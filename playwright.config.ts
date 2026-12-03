@@ -23,7 +23,7 @@ export default defineConfig({
     // ['blob'],
     // ['list'],
     // ['line'],
-    // ['allure-playwright']
+    ['allure-playwright']
   ],
 
   timeout: 15 * 1000, // milli seconds

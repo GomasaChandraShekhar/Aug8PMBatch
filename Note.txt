@@ -1181,5 +1181,25 @@ git commit -m "message" ::
 
 git push :: to push code to remote repo.
 
+===================================
+
+1 Dec 2026 
+
+Jenkins :: 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
