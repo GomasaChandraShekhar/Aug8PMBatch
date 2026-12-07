@@ -1187,14 +1187,37 @@ git push :: to push code to remote repo.
 
 Jenkins :: 
 
+===========================================
 
+Generative AI ::
 
+LLM :: Large Laguage Model :: 
 
+ChatGpt, Google Gemini, Claude :: 
 
+1. LLM can think but cannot perform.
 
+generate login script for gmail :: 
 
+Interact with browser
+Cannect with database
+Cannot run API and get response.
 
+Agent :: Bridge between LLM and real world tools (Browser, Database, API).
 
+MCP : Model Context Protocol :: Framework :: Playwright/Selenium/....
+
+Playwright MCP, Selenium MCP,
+mysql mcp, oracle mcp, postgress mcp
+
+=======================
+VS code installed
+Github account
+Playwright project 
+
+1. github copilot chat extension should be installed.
+2. Login to github.
+3. install Playwright mcp.
 
 
 
